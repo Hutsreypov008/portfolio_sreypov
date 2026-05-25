@@ -184,7 +184,6 @@ function App() {
   const [darkMode, setDarkMode] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
   const [typedText, setTypedText] = useState('');
-  const [isTyping, setIsTyping] = useState(true);
 
   const fullText = 'Web Developer Intern | Junior Full-Stack Developer';
 
@@ -199,7 +198,6 @@ function App() {
         setTypedText(fullText.slice(0, index + 1));
         index++;
       } else {
-        setIsTyping(false);
         clearInterval(typingInterval);
       }
     }, 80);
@@ -310,7 +308,7 @@ function App() {
                 <button onClick={() => scrollTo('Projects')} className="group inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-6 py-3 font-bold text-white shadow-glow transition hover:-translate-y-1 hover:bg-blue-700">
                   View Projects <ChevronRight className="transition group-hover:translate-x-1" size={18} />
                 </button>
-                <a href="/Sreypov-Hut-CV.pdf" className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3 font-bold text-slate-900 shadow-sm transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-white/10 dark:text-white">
+                <a href="/Sreypov-Hut-CV.pdf" download="Sreypov-Hut-CV.pdf" className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3 font-bold text-slate-900 shadow-sm transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-white/10 dark:text-white">
                   <Download size={18} /> Download CV
                 </a>
                 <button onClick={() => scrollTo('Contact')} className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold text-slate-700 transition hover:-translate-y-1 hover:bg-white/70 dark:text-slate-200 dark:hover:bg-white/10">
